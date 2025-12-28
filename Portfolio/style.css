@@ -1,0 +1,1246 @@
+:root {
+    --accent-color1: #9d86ff;
+    --accent-color2: #7d52fd;
+    --dark-color: #151022;
+    --para-color: #d0cfd3;
+    --white-color: #ffffff;
+    --darkbg-color: #1e1828;
+    --borderr: #3a3147;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+* a {
+    color: white;
+    text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: var(--white-color);
+}
+p {
+    font-family: "Satoshi", sans-serif;
+}
+
+.container {
+    width: 100% !important;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.portfolio {
+    background-color: var(--dark-color);
+    overflow: hidden;
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    color: var(--white-color);
+    position: relative;
+    font-family: "Satoshi", sans-serif;
+}
+.portfolio::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+    opacity: 0.5;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.particles-container {
+    position: fixed; /* Absolute-inu pakaram Fixed upayogikkuka */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+   z-index: 999;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.8); /* Alpam transparency nallathaanu */
+    border-radius: 50%;
+    pointer-events: none;
+    transition: transform 2s ease-out, opacity 2s ease-out; /* CSS transition JS-il ninnum maatti */
+}
+
+/* header-section--start ---------------------------*/
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--darkbg-color);
+}
+
+.header-class {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10rem;
+    gap: 2rem;
+    /* padding: 20px 0; */
+    position: relative;
+    z-index: 1;
+}
+.logo-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 1rem;
+    h4 {
+        color: var(--white-color);
+        font-size: 35px;
+    }
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: fit-content;
+    height: auto;
+    padding: 4px 9px;
+    position: relative;
+    margin-top: -0.5px;
+    margin-bottom: -0.5px;
+    border-radius: 50px;
+    border: none;
+    /* background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16)); */
+}
+
+/* Normal state */
+.navbar a {
+    color: var(--white-color);
+    font-family: "Bricolage Grotesque";
+    padding: 13px 5px;
+    /* border-radius: 50px; */
+    transition: 0.3s ease;
+}
+
+/* Hover state */
+.navbar a:hover {
+    border-bottom: solid 2px var(--accent-color2);
+    padding: 10px 5px;
+    color: var(--accent-color2);
+}
+.hire {
+    background: var(--white-color);
+    padding: 16px 17px;
+    border-radius: 50px;
+}
+
+h6 {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.hire h6 a {
+    color: black;
+    text-decoration: none;
+}
+
+.hire:hover {
+    background: var(--accent-color2);
+    color: var(--white-color);
+}
+.hire:hover h6 a {
+    color: white;
+}
+.lighting-effect {
+    position: absolute;
+    top: -204px;
+    left: -116px;
+    width: 1698px;
+    height: 711px;
+    display: flex;
+}
+.effect {
+    background-color: var(--accent-color2);
+    filter: blur(75px);
+}
+.effect-1 {
+    margin-top: 78.4px;
+    width: 120px;
+    height: 650px;
+    margin-left: 163.1px;
+    border-radius: 60px / 325px;
+    transform: rotate(-32deg);
+}
+.effect-2 {
+    margin-top: -3.5px;
+    width: 120px;
+    height: 500px;
+    margin-left: 249.9px;
+    border-radius: 60px / 250px;
+    transform: rotate(-30deg);
+}
+.effect-3 {
+    margin-top: -3.5px;
+    width: 120px;
+    height: 500px;
+    margin-left: 468px;
+    border-radius: 60px / 250px;
+    transform: rotate(-150deg);
+}
+.effect-4 {
+    margin-top: 78.4px;
+    width: 120px;
+    height: 650px;
+    margin-left: 174.1px;
+    border-radius: 60px / 325px;
+    transform: rotate(-148deg);
+}
+.nav_toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0px;
+    align-items: center;
+    cursor: pointer; /* മൗസ് വെക്കുമ്പോൾ കൈ ചിഹ്നം വരാൻ */
+
+    /* പ്രധാന മാറ്റം ഇവിടെയാണ് */
+    margin-left: auto;
+    transition: 0.3s;
+    z-index: 1001; /* മെനുവിന് മുകളിൽ നിൽക്കാൻ */
+}
+
+/* ഐക്കൺ വശങ്ങളിൽ മുട്ടി ഇരിക്കാതിരിക്കാൻ കണ്ടെയ്‌നറിൽ ചെറിയ മാറ്റം */
+.header-class {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; /* മുഴുവൻ വലിപ്പവും എടുക്കാൻ */
+    gap: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.nav_toggle span {
+    width: 35px;
+
+    height: 3px;
+
+    background: var(--white-color);
+
+    border-radius: 13px;
+
+    border: solid 0.01px var(--white-color);
+
+    transition: 0.5s all ease-in-out;
+
+    position: relative;
+}
+
+.nav_toggle :nth-child(2) {
+    transition: 0.5s all;
+}
+
+.nav_toggle.clicked span:nth-child(1) {
+    transform: rotate(45deg);
+
+    top: 14px;
+}
+
+.nav_toggle.clicked span:nth-child(3) {
+    transform: rotate(-45deg);
+
+    top: -8px;
+}
+
+.nav_toggle.clicked span:nth-child(2) {
+    transform: translateX(10px);
+
+    opacity: 0;
+}
+
+.mobile_nav {
+    position: fixed;
+    width: 11%;
+    background: var(--darkbg-color);
+
+    height: 78vh;
+    right: -82px;
+    top: 0;
+    /* display: flex; */
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1rem 0rem;
+    text-align: center;
+    color: white !important;
+    flex-direction: column;
+    display: none;
+    opacity: 0;
+    transition: 0.3s;
+    visibility: hidden;
+}
+
+.mobile_nav a {
+    text-decoration: none !important;
+
+    color: white !important;
+}
+
+.mobile_nav li {
+    list-style: none;
+}
+
+.mobile_nav p {
+    margin: 0;
+}
+
+.nav_ul_mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    list-style: none; /* ബുള്ളറ്റ് പോയിന്റ് ഒഴിവാക്കാൻ */
+}
+
+.nav_ul_mobile img {
+    width: 35px;
+    display: block;
+}
+
+.nav_ul_mobile li a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* ഇമേജും ടെക്സ്റ്റും സെന്ററിൽ വരാൻ */
+    position: relative;
+}
+
+.nav_ul_mobile span {
+    opacity: 0;
+    font-size: 0.9rem;
+    color: #ffffff;
+    transition: opacity 0.3s ease;
+    margin-top: 5px;
+}
+
+/* ലിസ്റ്റിൽ മൗസ് വെക്കുമ്പോൾ ടെക്സ്റ്റ് കാണിക്കാൻ */
+.nav_ul_mobile li:hover span {
+    opacity: 1;
+}
+
+/* header-section--end---------------------------*/
+/* hero-section--start---------------------------*/
+.hero-image {
+    position: relative;
+    width: 500px; /* Niṅṅaḷuṭe size nalkuka */
+}
+
+.hero-image img {
+    width: 100%;
+    transition: opacity 0.5s ease; /* Smooth transition-u vēṇḍi */
+}
+
+/* Hover cheyyumpōḷ uḷḷa image thudakkattil hide cheyyuka */
+.img-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+/* Container-il hover cheyyumpōḷ: */
+.hero-image:hover .img-main {
+    opacity: 0; /* Pazhaya image maayunnu */
+}
+
+.hero-image:hover .img-hover {
+    opacity: 1; /* Puthiya image varunnu */
+}
+/* Hover cheyyumpōḷ uḷḷa image thudakkattil hide cheyyuka */
+
+.hero-section {
+    padding: 0px 1.5rem;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    margin-top: 5rem;
+}
+/* inside hero-section */
+.hero-section .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.hero-section .hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+/* SUB-HEAD */
+.hero-section .sub-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 50px;
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
+    width: max-content;
+    padding: 10px 7px;
+    font-size: 20px;
+}
+
+/* MAIN HEAD */
+.hero-section .main-head h1 {
+    line-height: 1.2;
+    font-size: 70px;
+}
+
+.hero-section .main-head .second-line {
+    display: block;
+    padding-left: 80px;
+}
+
+/* PARAGRAPH */
+.hero-section .main-para {
+    font-size: 18px;
+    color: var(--para-color);
+    margin-top: 10px;
+}
+
+.hero-section .main-para span {
+    display: block;
+    margin-top: 4px;
+}
+
+/* BUTTONS */
+.hero-section .two-buttons {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.hero-section .two-buttons .button {
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
+    width: max-content;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.hero-section .two-buttons .button:hover {
+    background: white;
+    color: black;
+}
+.hero-section .two-buttons a:hover {
+    background: white;
+    color: black;
+}
+/* hero-section--end---------------------------*/
+/* service-strip-start-------------------------- */
+.service-strip {
+    width: 100%;
+    overflow: hidden; /* Purathekku pokunna content hide cheyyan */
+    background: #ffffff;
+    padding: 1.5rem 0;
+    margin: 3rem auto -5rem;
+    position: relative;
+    z-index: 3;
+}
+
+.strip-content {
+    display: flex;
+    align-items: center;
+    gap: 7rem; /* Spacing */
+    width: max-content; /* Content-inte length anusarichu width edukkan */
+    animation: scroll 20s linear infinite; /* Animation name, speed, loop */
+}
+
+.strip-content span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap; /* Text thazhekk pogaathirikkaan */
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Animation Define cheyyunnu */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%); /* Pathi dhooram ethumbol loop reset aakum */
+    }
+}
+
+/* Mouse vekkumpol animation nilkkan (Optional) */
+.service-strip:hover .strip-content {
+    animation-play-state: paused;
+}
+
+/* service-strip-end-------------------------- */
+/* --- ABOUT SECTION STYLES --- */
+.blurr {
+    position: absolute;
+    background-color: var(--accent-color2);
+    filter: blur(75px);
+    opacity: 0.5;
+    z-index: 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+/* LEFT SIDE */
+.blur-1 {
+    top: 268px;
+    left: -107px;
+}
+
+/* RIGHT SIDE */
+.blur-2 {
+    bottom: 460px;
+    right: -107px;
+}
+.about-section {
+    padding: 100px 1.5rem;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    margin-top: 5rem;
+    padding-top: 7rem; /* service strip overlap cheyyunnath kond extra top space */
+    background: var(--darkbg-color);
+}
+
+.about-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.about-image-column {
+    flex: 1;
+    max-width: 450px;
+    height: 550px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+}
+
+.designer-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+.about-text-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-top: 20px;
+}
+
+/* ABOUT ME - Subhead */
+.about-me-subhead {
+    color: var(--accent-color1);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+/* Main Heading */
+.about-text-column h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: var(--white-color);
+}
+
+/* Paragraphs */
+.description-para {
+    font-size: 18px;
+    color: var(--para-color);
+    line-height: 1.6;
+}
+
+/* Download CV Button */
+.download-button {
+    background: var(--white-color);
+    color: black;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: bold;
+    padding: 16px 25px;
+    border-radius: 50px;
+    width: max-content;
+    text-align: center;
+    margin-top: 1rem;
+    transition: 0.3s ease;
+}
+
+.download-button:hover {
+    background: var(--accent-color2);
+    color: var(--white-color);
+}
+
+/* --- Stats Strip STYLES (Bottom section: 0.6+, 2+, 100%) --- */
+
+.stats-strip-about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.stat-box {
+    flex: 1;
+    text-align: center;
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.35s ease;
+}
+
+.stat-box:hover {
+    border-color: var(--white-color);
+}
+
+.stat-number {
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--white-color);
+    line-height: 1;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.stat-number .plus {
+    color: var(--accent-color1);
+}
+
+.stat-label {
+    font-size: 16px;
+    color: var(--para-color);
+    margin-top: 5px;
+}
+
+/* ===================== SERVICES SECTION ===================== */
+.service-text {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    p {
+        color: var(--accent-color1);
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 2px;
+        font-family: "Bricolage Grotesque", sans-serif;
+    }
+    h2 {
+        margin-top: 10px;
+        font-size: 40px;
+        text-align: center;
+        color: var(--white-color);
+    }
+}
+.services-section {
+    padding: 120px 1.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* FLEX CONTAINER */
+.services-flex {
+    margin-top: 3.5rem;
+    display: flex;
+    flex-direction: column; /* Vertical aayi cards varan */
+    position: relative;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 1rem;
+}
+
+/* CARD BASE STYLES */
+.service-card {
+    background: rgba(255, 255, 255, 0.05); /* Image-le pole transparency */
+    border-radius: 20px;
+    padding: 25px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: row; /* Iconum textum nere varan */
+    align-items: center;
+    gap: 1.5rem;
+    width: 60%; /* Card-inte neelam kurakkan */
+    transition: 0.35s ease;
+}
+
+/* ALIGNMENT (Zigzag) */
+.service-card.left {
+    align-self: flex-start; /* Idath vashath nilkan */
+}
+
+.service-card.right {
+    align-self: flex-end; /* Valath vashath nilkan */
+}
+
+/* Text alignment inside card */
+.card-text {
+    text-align: left;
+}
+
+.service-card h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .service-card {
+        width: 100%; /* Mobile-il full width aakan */
+        flex-direction: column;
+        text-align: center;
+    }
+    .card-text {
+        text-align: center;
+    }
+}
+
+/* Hover Effect */
+.service-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+    border: 1px solid var(--white-color);
+}
+
+/* SVG-iyude purathulla div */
+.connector-line,
+.connector-left {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    right: 11rem;
+    bottom: 46rem;
+}
+
+/* SVG-iyude alignment adjust cheyyaan */
+.connector-line img {
+    width: 200px;
+    height: auto;
+    opacity: 1.4;
+}
+
+.connector-left img {
+    width: 110px;
+}
+/* ORO LINE-NUM PRATHYEKAM POSITION KODUKKUKA */
+
+/* Idath ninnu valathottekkulla line */
+.connector-line.first {
+    top: 5%;
+    right: 20%;
+}
+
+/* Valath ninnu idathottekkulla line */
+.connector-line.second {
+    top: 39.2%;
+    right: 20%;
+}
+.connector-line.third {
+    top: 72%;
+    right: 20%;
+}
+.connector-left.first {
+    top: 17%;
+    left: 29%;
+}
+.connector-left.second {
+    top: 51%;
+    left: 29%;
+}
+.connector-left.third {
+    top: 84%;
+    left: 29%;
+}
+/* ============ TOOLS SECTION ============ */
+
+.tools-section {
+    padding: 120px 1.5rem;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+/* purple blur behind cards */
+.tools-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 70%;
+    height: 320px;
+    background: radial-gradient(circle at center, rgba(157, 134, 255, 0.5), rgba(125, 82, 253, 0.15), transparent 70%);
+    filter: blur(110px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* heading reused from services section */
+.tools-section .section-tag {
+    font-size: 18px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent-color1);
+    text-align: center;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.tools-section .section-title {
+    margin-top: 10px;
+    font-size: 40px;
+    text-align: center;
+    color: var(--white-color);
+}
+
+/* GRID OF CARDS */
+
+.tools-grid {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+    justify-items: center;
+}
+
+/* CARD STYLE */
+
+.tool-card {
+    width: 180px;
+    height: 210px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 60%), rgba(255, 255, 255, 0.02);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: 0.3s ease;
+}
+
+/* logo */
+.tool-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* name */
+.tool-card span {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--white-color);
+}
+
+/* hover effect */
+.tool-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-color1);
+    box-shadow: 0 20px 30px -10px rgba(99, 102, 241, 0.15); /* Indigo tint ulla shadow */
+}
+.connect-next {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    right: 11rem;
+    bottom: 46rem;
+    right: 58rem;
+    bottom: 12.5rem;
+}
+
+/* SVG-iyude alignment adjust cheyyaan */
+.connect-next img {
+    width: 200px;
+    height: auto;
+    opacity: 1.4;
+}
+
+/* ============ PORTFOLIO-SECTION ============ */
+.blur-3 {
+    right: -10rem;
+    top: 22rem;
+}
+.portfolio-section {
+    display: flex;
+    gap: 2rem;
+    background: var(--darkbg-color);
+    margin-bottom: 7rem;
+    position: relative;
+    padding: 2rem;
+}
+.blur-4 {
+    left: -10rem;
+    top: 52rem;
+}
+.porfolio-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    p {
+        color: var(--accent-color1);
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 2px;
+        font-family: "Bricolage Grotesque", sans-serif;
+    }
+    h2 {
+        font-size: 40px;
+    }
+}
+.works {
+    padding: 10px 0 1.5rem;
+    margin-top: 4rem;
+}
+/* പഴയ .work-data ഡിസ്പ്ലേ കളയാൻ (ഇത് നിങ്ങളുടെ പഴയ CSS-ൽ ഉണ്ടെങ്കിൽ നീക്കം ചെയ്യുക) */
+.work-data {
+    display: none;
+}
+
+/* പോർട്ട്ഫോളിയോ ഐറ്റം സെറ്റിംഗ്സ് */
+.col-lg-6 {
+    position: relative;
+    border-radius: 32px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.col-lg-6 img {
+    width: 100%;
+    display: block;
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+/* ഹോവർ ചെയ്യുമ്പോൾ ഇമേജ് ബ്ലർ ആകാൻ */
+.col-lg-6:hover img {
+    filter: blur(10px); /* ബ്ലർ അളവ് ഇവിടെ കൂട്ടാം/കുറയ്ക്കാം */
+    transform: scale(1.05); /* ചെറിയൊരു സൂമിംഗ് ഇഫക്റ്റ് */
+}
+
+/* ഓവർലേ സെറ്റിംഗ്സ് */
+.work-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(21, 16, 34, 0.6); /* --dark-color ഉപയോഗിച്ചുള്ള ഷേഡ് */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0; /* ആദ്യം കാണില്ല */
+    transition: opacity 0.5s ease;
+    z-index: 2;
+}
+
+/* ഹോവർ ചെയ്യുമ്പോൾ ഓവർലേ കാണിക്കാൻ */
+.col-lg-6:hover .work-overlay {
+    opacity: 1;
+}
+
+/* ടെക്സ്റ്റ് സ്റ്റൈൽ */
+.overlay-text {
+    text-align: center;
+    padding: 20px;
+}
+
+.overlay-text p {
+    color: var(--accent-color1);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.overlay-text h5 {
+    color: var(--white-color);
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ---- GRID LAYOUT ---- */
+.works .row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 columns */
+    gap: 24px; /* space between cards */
+}
+
+.col-lg-6 {
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
+    overflow: hidden;
+    padding: 9px;
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGE */
+.col-lg-6 img {
+    width: 100%;
+    display: block;
+    border-radius: 24px;
+}
+.work-data {
+    padding: 10px 6px 4px;
+}
+.work-data p {
+    font-size: 20px;
+    color: var(--accent-color2);
+    margin-bottom: 4px;
+}
+.work-data h5 {
+    font-size: 32px;
+    text-transform: uppercase;
+}
+.btn {
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
+    width: max-content;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* Left and Right margins auto aakkunnu */
+    width: max-content;
+}
+/* ======END=========================== */
+.blur-class {
+    position: relative;
+}
+.blur-5 {
+    right: -10rem;
+    top: -14rem;
+}
+/* ============ CONTACT-SECTION============ */
+.contact-section {
+    width: 100%;
+    background: var(--darkbg-color);
+    border-radius: 50px 50px 0 0;
+    padding: 40px 48px 28px;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-section .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 48px;
+    position: relative;
+    z-index: 1;
+}
+
+/* LEFT SIDE */
+.contact-info {
+    flex: 0.9;
+}
+
+.contact-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-title span {
+    color: var(--accent-color2);
+}
+
+.info-block {
+    margin-bottom: 24px;
+}
+
+.info-label {
+    font-size: 16px;
+    color: var(--white-color);
+    margin-bottom: 6px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* SOCIAL ICONS */
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socials a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid var(--para-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--para-color);
+    text-decoration: none;
+    transition: 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.socials a:hover {
+    background: var(--accent-color1);
+    color: #0f0a1a;
+    transform: translateY(-1px);
+}
+
+/* FORM AREA */
+.contact-form-wrapper {
+    flex: 1.4;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-input,
+.form-textarea {
+    background: transparent;
+    border: 1px solid #7e7e7e50;
+    border-radius: 4px;
+    padding: 10px 12px;
+    color: var(--para-color);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #6e6680;
+}
+
+.form-textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: var(--para-color);
+    outline: none;
+    box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.4);
+}
+
+.full-row {
+    grid-column: 1 / -1;
+}
+
+/* BUTTON */
+.submit-btn {
+    margin-top: 8px;
+    width: fit-content;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 999px;
+    background: #f9fafb;
+    color: #111827;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.25);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.submit-btn:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 24px rgba(15, 23, 42, 0.35);
+}
+
+/* FOOTER */
+.bottom-row {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+}
+hr {
+    border: none;
+    height: 1px;
+    background: #3a3147;
+    margin: 40px 0;
+}

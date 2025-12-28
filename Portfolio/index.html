@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SHANA</title>
+        <link rel="stylesheet" href="script.js" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+        <!-- Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+        <!-- fonts-link -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+            rel="stylesheet"
+        />
+        <link href="https://api.fontshare.com/css?f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet" />
+        <!-- --- -->
+        <!-- font awesome cdn link -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css"
+            integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+            integrity="sha512-6lLUdeQ5uheMFbWm3CP271l14RsX1xtx+J5x2yeIDkkiBpeVTNhTqijME7GgRKKi6hCqovwCoBTlRBEC20M8Mg=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+    </head>
+    
+    <body>
+        <section class="portfolio">
+            <div class="gradient-background">
+                <div class="particles-container" id="particles-container"></div>
+            </div>
+            <div class="lighting-effect">
+                <div class="effect effect-1"></div>
+                <div class="effect effect-2"></div>
+                <div class="effect effect-3"></div>
+                <div class="effect effect-4"></div>
+            </div>
+            <!-- header-section--start -->
+            <header>
+                <div class="container">
+                    <div class="header-class">
+                        <div class="logo-name">
+                            <img src="./img/sparkle.png" alt="" />
+                            <a href="#hero-section"><h4>Shana</h4></a>
+                        </div>
+
+                        <nav class="navbar">
+                            <a href="#hero-section">HOME</a>
+                            <a href="#about-section">ABOUT</a>
+                            <a href="#services-section">SERVICE</a>
+                            <a href="#portfolio">PORTFOLIO</a>
+                            <a href="#contact">CONTACT</a>
+                        </nav>
+
+                        <div class="hire">
+                            <h6><a href="./img/SHANA PP CV.pdf" target="_blank" class="hire-btn"> Hire Me </a></h6>
+                        </div>
+
+                        <div class="nav_toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav_2_mobile">
+                    <div class="mobile_nav">
+                        <ul class="nav_ul_mobile">
+                            <li class="Icon-1">
+                                <a href="#hero-section"><img src="./img/home-icon.svg" alt="" /><span>Home</span></a>
+                            </li>
+                            <li class="Icon-2">
+                                <a href="#about-section"><img src="./img/about-icon.png" alt="" /><span>About</span></a>
+                            </li>
+                            <li class="Icon-3">
+                                <a href="#services-section"
+                                    ><img src="./img/sevice-icon.png" alt="" /><span>Services</span></a
+                                >
+                            </li>
+                            <li class="Icon-4">
+                                <a href="#portfolio"><img src="./img/portfolio-icon.png" alt="" /><span>Project</span></a>
+                            </li>
+                            <li class="Icon-5">
+                                <a href="#contact"><img src="./img/contact-icon.png" alt="" /><span>Contact</span></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+            <!-- header-section--end -->
+            <!-- hero-section--start -->
+            <section id="hero-section" class="hero-section">
+                <div class="container">
+                    <div class="hero-text">
+                        <div class="sub-head">
+                            <img src="./img/sparkle.png" alt="" />
+                            <h6>AVALABLE FOR OPPORTUNITIES</h6>
+                        </div>
+                        <div class="main-head">
+                            <h1>Hey, I'm Shana, <span class="second-line">UI/UX Designer</span></h1>
+                            <p class="main-para">
+                                Building professional, user-friendly designs that support
+                                <span>functionality and boost user engagement.</span>
+                            </p>
+                        </div>
+                        <div class="two-buttons">
+                            <div class="button"><a href="#contact">Let's Talk</a></div>
+                            <div class="button"><a href="#portfolio">My Works</a></div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="./img/hero-imag.svg" alt="Default Image" class="img-main" />
+                        <img src="./img/hero img2.svg" alt="Hover Image" class="img-hover" />
+                    </div>
+                </div>
+            </section>
+            <!-- hero-section--end-->
+            <!-- service-strip--start -->
+            <section id="service-strip" class="service-strip">
+                <div class="strip-content">
+                    <span><img src="./img/sparkle.png" alt="" />UI/UX Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />Web Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />App Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />Web Development</span>
+                    <span><img src="./img/sparkle.png" alt="" />Brand Strategy</span>
+
+                    <span><img src="./img/sparkle.png" alt="" />UI/UX Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />Web Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />App Design</span>
+                    <span><img src="./img/sparkle.png" alt="" />Web Development</span>
+                    <span><img src="./img/sparkle.png" alt="" />Brand Strategy</span>
+                </div>
+            </section>
+            <!-- service-strip--end -->
+            <!-- about-section--start -->
+            <section id="about-section" class="about-section">
+                <div class="blurr blur-1"></div>
+                <div class="container">
+                    <div class="about-content">
+                        <div class="about-image-column">
+                            <img src="./img/about.svg" alt="Professional UI/UX Designer" class="designer-photo" />
+                        
+                        </div>
+
+                        <div class="about-text-column">
+                            <p class="about-me-subhead">ABOUT ME</p>
+                            <h1>I'm a Professional UI/UX Designer, Based in the India.</h1>
+
+                            <p class="description-para">
+                                I am a UI/UX Designer passionate about creating user-friendly, intuitive digital
+                                experiences. I combine user research, design principles, and creativity to build clean,
+                                accessible interfaces that improve engagement and satisfaction.
+                            </p>
+
+                            <p class="description-para">
+                                My aim is to deliver affective solutions that align user needs with business goals across
+                                web and mobile platforms.
+                            </p>
+
+                            <a href="./img/SHANA PP CV.pdf" target="_blank" class="download-button"> Download CV </a>
+                        </div>
+                    </div>
+
+                    <div class="stats-strip-about">
+                        <div class="stat-box">
+                            <h2 class="stat-number">0.6<span class="plus">+</span></h2>
+                            <p class="stat-label">Month Of Experience</p>
+                        </div>
+                        <div class="stat-box">
+                            <h2 class="stat-number">2<span class="plus">+</span></h2>
+                            <p class="stat-label">Project Completed</p>
+                        </div>
+                        <div class="stat-box">
+                            <h2 class="stat-number">100<span class="plus">%</span></h2>
+                            <p class="stat-label">Clients satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="blurr blur-2"></div>
+            </section>
+            <!-- about-section--end-->
+            <!-- SERVICES SECTION START -->
+            <section id="services-section" class="services-section">
+                <div class="container">
+                    <div class="service-text">
+                        <p class="section-tag">SERVICES</p>
+                        <h2 class="section-title">My Specialities</h2>
+                    </div>
+
+                    <div class="services-flex">
+                        <div class="service-card left">
+                            <div class="service-icon"><img src="./img/html1.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>UI/UX Design</h3>
+                                <p>
+                                    Building professional, user-friendly designs that support functionality and boost user
+                                    engagement.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="connector-line first">
+                            <img src="./img/up-cure.svg" alt="" />
+                        </div>
+
+                        <div class="service-card right">
+                            <div class="service-icon"><img src="./img/mobile.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>Mobile App Design</h3>
+                                <p>
+                                    Designing seamless, user-friendly mobile apps that deliver engaging and intuitive
+                                    experiences.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="connector-left first">
+                            <img class="left-down" src="./img/down cure.svg" alt="" />
+                        </div>
+                        <div class="service-card left">
+                            <div class="service-icon"><img src="./img/design.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>Website Design</h3>
+                                <p>
+                                    Creating clean, responsive websites that offer intuitive navigation and enhance
+                                    experience.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="connector-line second">
+                            <img src="./img/up-cure.svg" alt="" />
+                        </div>
+                        <div class="service-card right">
+                            <div class="service-icon"><img src="./img/development.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>Web Development</h3>
+                                <p>
+                                    Building fast, reliable websites with clean code that deliver smooth, user-friendly
+                                    experiences.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="connector-left second">
+                            <img class="left-down" src="./img/down cure.svg" alt="" />
+                        </div>
+                        <div class="service-card left">
+                            <div class="service-icon"><img src="./img/bulb.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>Brand Strategy</h3>
+                                <p>
+                                    Developing clear brand strategies that connect with audiences and drive lasting business
+                                    growth.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="connector-line third">
+                            <img src="./img/up-cure.svg" alt="" />
+                        </div>
+                        <div class="service-card right">
+                            <div class="service-icon"><img src="./img/prototype.svg" alt="" /></div>
+                            <div class="card-text">
+                                <h3>Prototyping & Wireframing</h3>
+                                <p>Mapping layouts and flows with wireframes and prototypes that bring ideas to life.</p>
+                            </div>
+                        </div>
+                        <div class="connector-left third">
+                            <img class="left-down" src="./img/down cure.svg" alt="" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- SERVICES SECTION END -->
+            <!-- TOOLS SECTION START -->
+            <section id="tools-section" class="tools-section">
+                <div class="container">
+                    <p class="section-tag">TOOLS</p>
+                    <h2 class="section-title">My Design Arsenal</h2>
+
+                    <div class="tools-grid">
+                        <div class="tool-card">
+                            <img src="./img/figma.svg" alt="Figma" />
+                            <span>Figma</span>
+                        </div>
+
+                        <div class="tool-card">
+                            <img src="./img/bootstrap.svg" alt="Bootstrap" />
+                            <span>Bootstrap</span>
+                        </div>
+
+                        <div class="tool-card">
+                            <img src="./img/git.svg" alt="Git" />
+                            <span>GIT</span>
+                        </div>
+
+                        <div class="tool-card">
+                            <img src="./img/css.svg" alt="CSS" />
+                            <span>CSS</span>
+                        </div>
+
+                        <div class="tool-card">
+                            <img src="./img/html.svg" alt="HTML" />
+                            <span>HTML</span>
+                        </div>
+
+                        <div class="tool-card">
+                            <img src="./img/javascript.svg" alt="JavaScript" />
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- TOOLS SECTION END -->
+            <!-- PORTFOLIO-SECTION START -->
+            <section id="portfolio" class="portfolio-section">
+                <div class="blurr blur-3"></div>
+                <div class="container">
+                    <div class="blurr blur-4"></div>
+                    <!-- <div class="blurr blur-4"></div>
+                    <div class="blurr blur-5"></div> -->
+                    <div class="porfolio-heading">
+                        <p>PORTFOLIO</p>
+                        <h2>Projects that reflect my expertise and vision</h2>
+                    </div>
+                    <div class="works">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="./img/energycare.svg" alt="" />
+                                <div class="work-overlay">
+                                    <div class="overlay-text">
+                                        <p>Web Design</p>
+                                        <h5>ENERGY CARE</h5>
+                                    </div>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="btn"><a href="#contact">View More</a></div>
+                </div>
+            </section>
+            <div class="blur-class"><div class="blurr blur-5"></div></div>
+
+            <!-- PORTFOLIO-SECTION END -->
+            <!-- contact-section-start -->
+            <footer id="contact" class="contact-section">
+                <div class="container">
+                    <div class="contact-wrapper">
+                        <!-- LEFT COLUMN -->
+                        <div class="contact-info">
+                            <h2 class="contact-title">
+                                Contact Me,<br />
+                                <span>Design starts with a<br />conversation</span>
+                            </h2>
+
+                            <div class="info-block">
+                                <div class="info-label">Phone</div>
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <img src="./img/pho.svg" alt="phone" />
+                                    </div>
+                                    <div class="info-text-main">+91 9746153564</div>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-label">Email</div>
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <img src="./img/email.svg" alt="email" />
+                                    </div>
+                                    <div class="info-text-main">connect.shanapp@gmail.com</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT FORM COLUMN -->
+                        <div class="contact-form-wrapper">
+                            <form action="#" method="post">
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="name">Full Name</label>
+                                        <input class="form-input" type="text" id="name" placeholder="e.g. Shana" required />
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input
+                                            class="form-input"
+                                            type="email"
+                                            id="email"
+                                            placeholder="e.g. example@gmail.com"
+                                            required
+                                        />
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input class="form-input" type="tel" id="phone" placeholder="e.g. +91 9746153564" />
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="subject">Subject <span class="optional">(Optional)</span></label>
+                                        <input class="form-input" type="text" id="subject" placeholder="e.g. Web Design" />
+                                    </div>
+
+                                    <div class="form-group full-row">
+                                        <label for="message">Message</label>
+                                        <textarea
+                                            class="form-textarea"
+                                            id="message"
+                                            placeholder="Tell me about your idea..."
+                                            required
+                                        ></textarea>
+                                    </div>
+                                </div>
+
+                                <button class="submit-btn" type="submit">
+                                    Send Message <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    <!-- contact-wrapper end -->
+                    <hr />
+                    <!-- FOOTER ROW (Correct position inside container) -->
+                    <div class="bottom-row">
+                        <div class="socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        <div class="copyright">© 2025 Shana pp. All Rights Reserved.</div>
+                    </div>
+                </div>
+                <!-- container end -->
+            </footer>
+
+            <!-- contact-section-end -->
+        </section>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                console.log("JQuery is working!");
+
+                $(".nav_toggle").on("click", function (e) {
+                    e.preventDefault();
+                    $(".mobile_nav").toggleClass("toggled");
+                    $(this).toggleClass("clicked");
+                    console.log("Button Clicked!");
+                });
+            });
+        </script>
+        <script>
+            // Create particle effect
+            const particlesContainer = document.getElementById("particles-container");
+            const particleCount = 80;
+
+            // Create particles
+            for (let i = 0; i < particleCount; i++) {
+                createParticle();
+            }
+
+            function createParticle() {
+                const particle = document.createElement("div");
+                particle.className = "particle";
+
+                // Random size (small)
+                const size = Math.random() * 3 + 1;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+
+                // Initial position
+                resetParticle(particle);
+
+                particlesContainer.appendChild(particle);
+
+                // Animate
+                animateParticle(particle);
+            }
+
+            function resetParticle(particle) {
+                // Random position
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+
+                particle.style.left = `${posX}%`;
+                particle.style.top = `${posY}%`;
+                particle.style.opacity = "0";
+
+                return {
+                    x: posX,
+                    y: posY,
+                };
+            }
+
+            function animateParticle(particle) {
+                // Initial position
+                const pos = resetParticle(particle);
+
+                // Random animation properties
+                const duration = Math.random() * 10 + 10;
+                const delay = Math.random() * 5;
+
+                // Animate with GSAP-like timing
+                setTimeout(() => {
+                    particle.style.transition = `all ${duration}s linear`;
+                    particle.style.opacity = Math.random() * 0.3 + 0.1;
+
+                    // Move in a slight direction
+                    const moveX = pos.x + (Math.random() * 20 - 10);
+                    const moveY = pos.y - Math.random() * 30; // Move upwards
+
+                    particle.style.left = `${moveX}%`;
+                    particle.style.top = `${moveY}%`;
+
+                    // Reset after animation completes
+                    setTimeout(() => {
+                        animateParticle(particle);
+                    }, duration * 1000);
+                }, delay * 1000);
+            }
+
+            // Mouse interaction
+            document.addEventListener("mousemove", (e) => {
+                // Create particles at mouse position
+                const mouseX = (e.clientX / window.innerWidth) * 100;
+                const mouseY = (e.clientY / window.innerHeight) * 100;
+
+                // Create temporary particle
+                const particle = document.createElement("div");
+                particle.className = "particle";
+
+                // Small size
+                const size = Math.random() * 4 + 2;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+
+                // Position at mouse
+                particle.style.left = `${mouseX}%`;
+                particle.style.top = `${mouseY}%`;
+                particle.style.opacity = "0.6";
+
+                particlesContainer.appendChild(particle);
+
+                // Animate outward
+                setTimeout(() => {
+                    particle.style.transition = "all 2s ease-out";
+                    particle.style.left = `${mouseX + (Math.random() * 10 - 5)}%`;
+                    particle.style.top = `${mouseY + (Math.random() * 10 - 5)}%`;
+                    particle.style.opacity = "0";
+
+                    // Remove after animation
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 2000);
+                }, 10);
+
+                // Subtle movement of gradient spheres
+                const spheres = document.querySelectorAll(".gradient-sphere");
+                const moveX = (e.clientX / window.innerWidth - 0.5) * 5;
+                const moveY = (e.clientY / window.innerHeight - 0.5) * 5;
+
+                spheres.forEach((sphere) => {
+                    const currentTransform = getComputedStyle(sphere).transform;
+                    sphere.style.transform = `translate(${moveX}px, ${moveY}px)`;
+                });
+            });
+        </script>
+    </body>
+</html>
